@@ -1,0 +1,3 @@
+Do AI Stock Price Reactions Outlast Public Attention? Evidence from Four AI Innovation Announcements, 2022–2026
+
+My project asks whether stock price reactions to the announcements of ChatGPT, DeepSeek, Google Gemini, and Meta Muse last longer than public attention. I’ll track public interest and stock performance on each announcement day and over the next 20 trading days to see whether price moves persist as search interest fades. This matters because it can help readers understand how the market responds to AI news and whether chipmakers and large technology companies react differently. I’ll use announcement dates, historical stock and market benchmark prices, and search interest data for the AI products and related stocks.
